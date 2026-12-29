@@ -44,13 +44,13 @@ export function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href="#location" className="transition hover:text-white">
-                    Location &amp; Rules
+                  <a href="#book" className="transition hover:text-white">
+                    Rates
                   </a>
                 </li>
                 <li>
-                  <a href="#book" className="transition hover:text-white">
-                    Dates &amp; Rates
+                  <a href="#location" className="transition hover:text-white">
+                    Location
                   </a>
                 </li>
               </ul>
@@ -67,7 +67,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-[#D8D3CC] transition hover:text-white"
                 >
-                  <span>Facebook Page</span>
+                  <span>Facebook</span>
                   <ExternalLink className="h-3.5 w-3.5 opacity-75" />
                 </a>
                 <a
@@ -76,8 +76,8 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-[#D8D3CC] transition hover:text-white"
                 >
-                  <MessageCircle className="h-4 w-4 text-[#D8B998]" />
-                  <span>Message Host</span>
+                  <span>Messenger</span>
+                  <ExternalLink className="h-3.5 w-3.5 opacity-75" />
                 </a>
               </div>
             </div>
@@ -88,7 +88,6 @@ export function Footer() {
           <p>
             © {currentYear} {PROPERTY.name}. All rights reserved.
           </p>
-          <p className="max-w-md sm:text-right">{CONTACT.bookingNote}</p>
         </div>
       </div>
     </footer>

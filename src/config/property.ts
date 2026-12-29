@@ -123,7 +123,7 @@ export const CONTACT = {
 export const PROPERTY = {
   name: 'Maison de Lovelace',
   shortTagline: 'Your private two-story family villa in Tayabas, Quezon',
-  locationLabel: 'Private Family Villa · Philippines',
+  locationLabel: 'Tayabas City, Quezon · Philippines',
   heroImage: '/images/hero.jpg',
   heroImageAlt:
     'Maison de Lovelace two-story cream villa with stone pillars, dark bronze railings, arched windows, palm trees, and open lanai at sunset',
@@ -322,11 +322,11 @@ export const AMENITIES: AmenityItem[] = [
     icon: 'kitchen',
   },
   {
-    id: 'parking',
-    name: 'Gated Parking',
+    id: 'shower',
+    name: 'Hot Shower',
     description:
-      'Secure, enclosed on-site parking driveway inside the villa grounds for easy arrival and peace of mind.',
-    icon: 'parking',
+      'Modern tiled ensuites equipped with brushed brass rain showers and reliable hot water.',
+    icon: 'shower',
   },
   {
     id: 'balcony',
@@ -343,18 +343,18 @@ export const AMENITIES: AmenityItem[] = [
     icon: 'lawn',
   },
   {
-    id: 'shower',
-    name: 'Hot Shower',
-    description:
-      'Modern tiled ensuites equipped with brushed brass rain showers and reliable hot water.',
-    icon: 'shower',
-  },
-  {
     id: 'lanai',
     name: 'Open Lanai',
     description:
       'Breezy covered outdoor lanai ideal for morning coffee, afternoon lounging, and family gatherings.',
     icon: 'lanai',
+  },
+  {
+    id: 'parking',
+    name: 'Gated Parking',
+    description:
+      'Secure, enclosed on-site parking driveway inside the villa grounds for easy arrival and peace of mind.',
+    icon: 'parking',
   },
 ];
 
@@ -366,14 +366,15 @@ export const AMENITIES: AmenityItem[] = [
  */
 export const LOCATION = {
   heading: 'Find Your Sanctuary',
-  addressSummary: 'Replace with your exact barangay, city, and province, Philippines',
+  addressSummary:
+    'Los Manos Subdivision, Brgy. Dapdap, City of Tayabas, 4327 Quezon, Philippines',
   directionsNote:
-    'Exact pin location, landmark instructions, and gate access details will be shared via Messenger once your booking is confirmed.',
-  /** Placeholder Google Maps embed URL — swap with your property's iframe `src` */
+    'Exact gate access details and arrival instructions will be shared via Messenger once your booking is confirmed.',
+  /** Official Google Maps embed URL for the Maison de Lovelace pin */
   googleMapsEmbedUrl:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7913456.609581755!2d117.16384245!3d12.7503486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x324053215f87de63%3A0x784790ef7a29da57!2sPhilippines!5e0!3m2!1sen!2sph!4v1700000000000!5m2!1sen!2sph',
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3351.3833415536133!2d121.56862612433677!3d14.049407040335263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd535c3826ee5b%3A0x801ddfe5f22ad724!2sMaison%20de%20Lovelace!5e1!3m2!1sen!2ssg!4v1798555205139!5m2!1sen!2ssg',
   /** Direct link for the "Open in Google Maps" button */
-  googleMapsLink: 'https://www.google.com/maps/search/?api=1&query=Philippines',
+  googleMapsLink: 'https://maps.app.goo.gl/1QtXwfVyJhTPNto1A',
 };
 
 /* --------------------------------------------------------------------------
@@ -401,13 +402,8 @@ export const HOUSE_RULES: HouseRule[] = [
       'Smoking and vaping are strictly prohibited inside the villa. Please use designated outdoor areas only.',
   },
   {
-    title: 'Balcony & Lanai Safety',
-    detail:
-      'Children must be supervised at all times on the upper wrap-around balcony, stairs, and open lanai.',
-  },
-  {
     title: 'Care for the Villa',
     detail:
-      'Please treat Maison de Lovelace like home, switch off lights and AC when stepping out, and report any accidental damage promptly.',
+      'Please treat Maison de Lovelace like home, switch off lights and fans when stepping out, and report any accidental damage promptly.',
   },
 ];

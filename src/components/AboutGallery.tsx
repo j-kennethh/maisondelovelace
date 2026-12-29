@@ -71,7 +71,6 @@ export function AboutGallery() {
               {[
                 'Wrap-Around Balcony',
                 'Expansive Lawn',
-                'Gated Parking',
                 'Open Lanai',
               ].map((tag) => (
                 <span
