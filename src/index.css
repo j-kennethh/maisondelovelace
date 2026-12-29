@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sand: #faf8f5;
+  --color-sand-deep: #f2ede5;
+  --color-charcoal: #1f2421;
+  --color-charcoal-soft: #4a504b;
+  --color-bronze: #b08968;
+  --color-bronze-dark: #9c6644;
+  --color-bronze-light: #e7dbcf;
+  --font-display: "Playfair Display", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-sand);
+    color: var(--color-charcoal);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom warm boutique styling for react-day-picker v9 */
+.rdp-lovelace {
+  --rdp-accent-color: #9c6644;
+  --rdp-accent-background-color: #f0e6da;
+  --rdp-day-height: 2.6rem;
+  --rdp-day-width: 2.6rem;
+  --rdp-day_button-border-radius: 9999px;
+  --rdp-range_middle-background-color: #f0e6da;
+  --rdp-range_middle-color: #1f2421;
+  --rdp-range_start-color: #ffffff;
+  --rdp-range_start-date-background-color: #9c6644;
+  --rdp-range_end-color: #ffffff;
+  --rdp-range_end-date-background-color: #9c6644;
+  --rdp-selected-border: 2px solid #9c6644;
+  --rdp-today-color: #9c6644;
+  margin: 0 auto;
+  font-family: var(--font-sans);
+}
+
+.rdp-lovelace .rdp-months {
+  justify-content: center;
+  gap: 1.75rem;
+}
+
+.rdp-lovelace .rdp-month_caption {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #1f2421;
+  padding-bottom: 0.5rem;
+}
+
+.rdp-lovelace .rdp-weekday {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #7c756c;
+}
+
+.rdp-lovelace .rdp-day_button {
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 150ms ease, color 150ms ease, transform 150ms ease;
+}
+
+.rdp-lovelace .rdp-day_button:hover:not(:disabled) {
+  background-color: #efe5d8;
+}
+
+.rdp-lovelace .rdp-disabled .rdp-day_button {
+  color: #c2bbb2;
+  cursor: not-allowed;
+}
+
+.rdp-lovelace .rdp-blocked .rdp-day_button {
+  color: #a88877;
+  text-decoration: line-through;
+  text-decoration-color: #b08968;
+  background-color: #f6efe8;
+  opacity: 0.85;
+}
+
+.rdp-lovelace .rdp-range_start .rdp-day_button,
+.rdp-lovelace .rdp-range_end .rdp-day_button {
+  background-color: #9c6644;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.rdp-lovelace .rdp-range_middle .rdp-day_button {
+  border-radius: 0;
+}
+
+.rdp-lovelace .rdp-chevron {
+  fill: #9c6644;
+}
+
+.rdp-lovelace .rdp-button_previous,
+.rdp-lovelace .rdp-button_next {
+  border-radius: 9999px;
+  border: 1px solid #e5ddd3;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.rdp-lovelace .rdp-button_previous:hover,
+.rdp-lovelace .rdp-button_next:hover {
+  background-color: #f2ede5;
+  border-color: #b08968;
+}
+
+/* Smooth fade-in animation for modal / lightbox */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 180ms ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
