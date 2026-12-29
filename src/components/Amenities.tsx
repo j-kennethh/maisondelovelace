@@ -6,8 +6,8 @@ import {
   Sunrise,
   Trees,
   UtensilsCrossed,
-  Waves,
   Wifi,
+  Wind,
 } from 'lucide-react';
 import { AMENITIES, type AmenityItem } from '../config/property';
 
@@ -19,7 +19,7 @@ const ICON_MAP: Record<AmenityItem['icon'], ComponentType<{ className?: string }
   balcony: Sunrise,
   lawn: Trees,
   shower: ShowerHead,
-  pool: Waves,
+  lanai: Wind,
 };
 
 export function Amenities() {

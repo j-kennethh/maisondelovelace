@@ -72,7 +72,7 @@ export function AboutGallery() {
                 'Wrap-Around Balcony',
                 'Expansive Lawn',
                 'Gated Parking',
-                'Private Pool',
+                'Open Lanai',
               ].map((tag) => (
                 <span
                   key={tag}

@@ -5,8 +5,8 @@ import { PROPERTY } from '../config/property';
 const NAV_LINKS = [
   { label: 'Gallery', href: '#gallery' },
   { label: 'Amenities', href: '#amenities' },
-  { label: 'Location', href: '#location' },
   { label: 'Rates', href: '#book' },
+  { label: 'Location', href: '#location' },
 ];
 
 export function Navbar() {

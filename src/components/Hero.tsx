@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowDown, Calendar, Sparkles } from 'lucide-react';
+import { ArrowDown, Calendar } from 'lucide-react';
 import { PROPERTY } from '../config/property';
 
 export function Hero() {
@@ -45,13 +45,8 @@ export function Hero() {
       {/* Content */}
       <div className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-12 pt-32 sm:px-6 sm:pb-16 lg:px-8 lg:pb-20">
         <div className="max-w-2xl">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#E7DBCF]/40 bg-[#1F2421]/45 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#F2E6D8] backdrop-blur-sm">
-            <Sparkles className="h-3.5 w-3.5 text-[#D8B998]" />
-            <span>{PROPERTY.heroEyebrow}</span>
-          </div>
-
           <h1 className="font-display text-4xl font-semibold leading-[1.08] tracking-tight text-[#FAF8F5] sm:text-5xl md:text-6xl lg:text-[4.25rem]">
-            Golden hours by the pool, gathered in quiet comfort.
+            Maison de Lovelace
           </h1>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-[#F2EDE5]/92 sm:text-lg">

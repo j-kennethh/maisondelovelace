@@ -40,7 +40,7 @@ export interface AmenityItem {
     | 'balcony'
     | 'lawn'
     | 'shower'
-    | 'pool';
+    | 'lanai';
 }
 
 export interface HouseRule {
@@ -122,22 +122,21 @@ export const CONTACT = {
  * -------------------------------------------------------------------------- */
 export const PROPERTY = {
   name: 'Maison de Lovelace',
-  shortTagline: 'Your private two-story family retreat in the Philippines',
+  shortTagline: 'Your private two-story family villa in Tayabas, Quezon',
   locationLabel: 'Private Family Villa · Philippines',
-  heroEyebrow: 'Boutique Family Retreat',
   heroImage: '/images/hero.jpg',
   heroImageAlt:
-    'Maison de Lovelace two-story cream villa with stone pillars, dark bronze railings, arched windows, palm trees, and lit swimming pool at sunset',
+    'Maison de Lovelace two-story cream villa with stone pillars, dark bronze railings, arched windows, palm trees, and open lanai at sunset',
   logoImage: '/images/logo.jpg',
   aboutHeading: 'Timeless warmth meets tropical ease',
   aboutParagraphs: [
     'Framed by swaying palms, stacked stone pillars, and glowing arched windows, Maison de Lovelace is designed for unhurried family gatherings and intimate group getaways. Every stay grants your group private access to the entire two-story villa and its sunlit grounds.',
-    'Step through the grand arched doorway into a soaring double-height foyer and illuminated curved staircase, spend afternoons lounging by the tiled pool or out on the expansive lawn, and wind down together on the patterned wrap-around balcony with gated on-site parking for total peace of mind.',
+    'Step through the grand arched doorway into a soaring double-height foyer and illuminated curved staircase, spend afternoons unwinding on the breezy open lanai or out on the expansive lawn, and gather together on the patterned wrap-around balcony with gated on-site parking for total peace of mind.',
   ],
   aboutHighlights: [
-    { value: '2 Stories', label: 'Whole-Villa Privacy' },
+    { value: '4 Bedrooms', label: 'With En-Suite Bathroom' },
     { value: 'Up to 15', label: 'Guests Comfortable' },
-    { value: 'Pool & Lawn', label: 'Outdoor Grounds' },
+    { value: 'Lanai & Lawn', label: 'Outdoor Grounds' },
     { value: 'Gated', label: 'Private Parking' },
   ],
   aboutImages: {
@@ -169,10 +168,10 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   {
     id: 'villa-sunset',
     src: '/images/hero.jpg',
-    alt: 'Full exterior view of Maison de Lovelace with swimming pool at sunset',
-    title: 'Twilight Villa & Pool',
+    alt: 'Full exterior view of Maison de Lovelace two-story villa and open lanai at sunset',
+    title: 'Twilight Villa Exterior',
     caption:
-      'Cream facade, stone-clad columns, dark bronze railings, and a lit tiled swimming pool framed by palms.',
+      'Cream facade, stone-clad columns, dark bronze railings, arched windows, and a welcoming open lanai framed by palms.',
     category: 'exterior',
     featured: true,
   },
@@ -351,11 +350,11 @@ export const AMENITIES: AmenityItem[] = [
     icon: 'shower',
   },
   {
-    id: 'pool',
-    name: 'Private Swimming Pool',
+    id: 'lanai',
+    name: 'Open Lanai',
     description:
-      'Lit tiled swimming pool with a shallow lounge section reserved exclusively for your group.',
-    icon: 'pool',
+      'Breezy covered outdoor lanai ideal for morning coffee, afternoon lounging, and family gatherings.',
+    icon: 'lanai',
   },
 ];
 
@@ -402,9 +401,9 @@ export const HOUSE_RULES: HouseRule[] = [
       'Smoking and vaping are strictly prohibited inside the villa. Please use designated outdoor areas only.',
   },
   {
-    title: 'Pool & Balcony Safety',
+    title: 'Balcony & Lanai Safety',
     detail:
-      'No lifeguard on duty. Children must be supervised at all times near the swimming pool and upper balconies.',
+      'Children must be supervised at all times on the upper wrap-around balcony, stairs, and open lanai.',
   },
   {
     title: 'Care for the Villa',
