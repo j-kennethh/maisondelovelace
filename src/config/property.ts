@@ -404,6 +404,6 @@ export const HOUSE_RULES: HouseRule[] = [
   {
     title: 'Care for the Villa',
     detail:
-      'Please treat Maison de Lovelace like home, switch off lights and fans when stepping out, and report any accidental damage promptly.',
+      'Please switch off lights and fans when stepping out, and report any accidental damage promptly.',
   },
 ];

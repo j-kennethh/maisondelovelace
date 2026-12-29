@@ -1,4 +1,4 @@
-import { ExternalLink, MessageCircle } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import { CONTACT, PROPERTY } from '../config/property';
 
 export function Footer() {
