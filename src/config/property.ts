@@ -117,6 +117,12 @@ export const CONTACT = {
     'Availability, payments, and key collection are arranged directly with our host via Facebook Messenger.',
 };
 
+/**
+ * Resolves images inside `public/images/` relative to Vite's configured `base`
+ * so paths work on both localhost and GitHub Pages subpaths.
+ */
+const img = (file: string) => `${import.meta.env.BASE_URL}images/${file}`;
+
 /* --------------------------------------------------------------------------
  *  4. CORE PROPERTY DETAILS & HERO CONTENT
  * -------------------------------------------------------------------------- */
@@ -124,10 +130,10 @@ export const PROPERTY = {
   name: 'Maison de Lovelace',
   shortTagline: 'Your private two-story family villa in Tayabas, Quezon',
   locationLabel: 'Tayabas City, Quezon · Philippines',
-  heroImage: '/images/hero.jpg',
+  heroImage: img('hero.jpg'),
   heroImageAlt:
     'Maison de Lovelace two-story cream villa with stone pillars, dark bronze railings, arched windows, palm trees, and open lanai at sunset',
-  logoImage: '/images/logo.jpg',
+  logoImage: img('logo.jpg'),
   aboutHeading: 'Timeless warmth meets tropical ease',
   aboutParagraphs: [
     'Framed by swaying palms, stacked stone pillars, and glowing arched windows, Maison de Lovelace is designed for unhurried family gatherings and intimate group getaways. Every stay grants your group private access to the entire two-story villa and its sunlit grounds.',
@@ -141,11 +147,11 @@ export const PROPERTY = {
   ],
   aboutImages: {
     primary: {
-      src: '/images/main_door.jpg',
+      src: img('main_door.jpg'),
       alt: 'Grand arched dark wood main door opening into the marble foyer, curved staircase, and dining area',
     },
     secondary: {
-      src: '/images/stairs_2.jpg',
+      src: img('stairs_2.jpg'),
       alt: 'Second-floor view overlooking the lit crystal chandelier, curved wooden staircase, and double-height foyer',
     },
   },
@@ -167,7 +173,7 @@ export const GALLERY_CATEGORIES: { id: GalleryCategory; label: string }[] = [
 export const GALLERY_IMAGES: GalleryImage[] = [
   {
     id: 'villa-sunset',
-    src: '/images/hero.jpg',
+    src: img('hero.jpg'),
     alt: 'Full exterior view of Maison de Lovelace two-story villa and open lanai at sunset',
     title: 'Twilight Villa Exterior',
     caption:
@@ -177,7 +183,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'grand-entry',
-    src: '/images/main_door.jpg',
+    src: img('main_door.jpg'),
     alt: 'Arched main entrance opening to the curved staircase and dining space',
     title: 'Grand Arched Entrance',
     caption:
@@ -186,7 +192,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'illuminated-stairs',
-    src: '/images/stairs_1.jpg',
+    src: img('stairs_1.jpg'),
     alt: 'Curved wood staircase with warm under-step LED lighting and tall arched windows',
     title: 'Curved Illuminated Staircase',
     caption:
@@ -196,7 +202,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'wrap-balcony',
-    src: '/images/balcony.jpg',
+    src: img('balcony.jpg'),
     alt: 'Patterned-tile wrap-around balcony with dark metal railings overlooking greenery',
     title: 'Wrap-Around Balcony',
     caption:
@@ -205,7 +211,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'master-suite',
-    src: '/images/master_bedroom.jpg',
+    src: img('master_bedroom.jpg'),
     alt: 'Master bedroom with tufted bed, arched window, warm cove lighting, and balcony doors',
     title: 'Master Suite',
     caption:
@@ -215,7 +221,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'foyer-overview',
-    src: '/images/stairs_2.jpg',
+    src: img('stairs_2.jpg'),
     alt: 'Overhead gallery view of the foyer chandelier and curved staircase',
     title: 'Double-Height Gallery',
     caption:
@@ -224,7 +230,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'sliding-terrace',
-    src: '/images/sliding_door.jpg',
+    src: img('sliding_door.jpg'),
     alt: 'Sunlit glass sliding doors opening to a patterned balcony bench and lush trees',
     title: 'Sunlit Terrace Doors',
     caption:
@@ -233,7 +239,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'bedroom-two',
-    src: '/images/bedroom_2.jpg',
+    src: img('bedroom_2.jpg'),
     alt: 'Bright second bedroom with balcony double doors, arched window, and cove lighting',
     title: 'Balcony Bedroom',
     caption:
@@ -242,7 +248,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'crystal-chandelier',
-    src: '/images/chandelier.jpg',
+    src: img('chandelier.jpg'),
     alt: 'Multi-tiered crystal chandelier glowing in front of an arched upper window at night',
     title: 'Evening Chandelier Glow',
     caption:
@@ -251,7 +257,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'bedroom-three',
-    src: '/images/bedroom_3.jpg',
+    src: img('bedroom_3.jpg'),
     alt: 'Cozy third bedroom with iron bed frame, dual arched windows, and cove lighting',
     title: 'Garden-View Bedroom',
     caption:
@@ -260,7 +266,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'high-ceiling',
-    src: '/images/high_ceiling.jpg',
+    src: img('high_ceiling.jpg'),
     alt: 'Soaring double-height foyer ceiling filled with natural daylight from arched windows',
     title: 'High-Ceiling Atrium',
     caption:
@@ -269,7 +275,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'arched-windows-dusk',
-    src: '/images/windows.jpg',
+    src: img('windows.jpg'),
     alt: 'Exterior arched windows glowing warmly beside vintage-style wall sconces at dusk',
     title: 'Arched Windows at Dusk',
     caption:
@@ -278,7 +284,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'ensuite-slate',
-    src: '/images/bedroom_2_toilet.jpg',
+    src: img('bedroom_2_toilet.jpg'),
     alt: 'Modern bathroom with slate feature wall, brass rain shower, and arched gold mirror',
     title: 'Slate & Brass Ensuite',
     caption:
@@ -287,7 +293,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: 'ensuite-navy',
-    src: '/images/bedroom_3_toilet.jpg',
+    src: img('bedroom_3_toilet.jpg'),
     alt: 'Modern bathroom with deep navy tiled shower wall, brass rain shower, and vanity mirror',
     title: 'Midnight Tile Ensuite',
     caption:
